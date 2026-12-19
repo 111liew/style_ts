@@ -1,17 +1,29 @@
-# style_ts
+# StyleTS
 
-StyleTS Outfit Application
+Personal wardrobe and outfit management application built with Flutter and SQLite as an academic mobile development project.
 
-## Getting Started
+## Features
+- Local registration and login
+- Fashion aesthetic selection and wardrobe management
+- Camera integration and outfit details
+- Light and dark themes and local persistence
 
-This project is a starting point for a Flutter application.
+## Technology
+Flutter, Dart, SQLite (sqflite), Flutter Camera, Flutter Test.
 
-A few resources to get you started if this is your first Flutter project:
+## Getting started
+The actual application is in the nested `style_ts/` directory.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```sh
+cd style_ts
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Testing
+Database and UI tests are included. Run `flutter analyze` and `flutter test` from the application directory.
+
+## Scope
+Academic prototype with local authentication and storage; not a production authentication service.
+
+Author: Nathaniel Liew | University of Technology Sarawak (UTS)
